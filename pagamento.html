@@ -1,0 +1,3 @@
+<!doctype html><html lang='pt-BR'><head><meta charset='utf-8'><meta name='viewport' content='width=device-width,initial-scale=1'><title>Pagamento</title><link rel='stylesheet' href='style.css'></head>
+<body><div class='container fade-in'><header><div class='brand'>Pagamento • Innov Car</div></header><main class='card' style='text-align:center;'><h2>Pagamento</h2><p>Plano: <span id='plano'></span></p><button class='btn btn-primary' onclick='pagar()'>Confirmar Pagamento</button></main></div>
+<script>document.getElementById('plano').textContent=localStorage.getItem('planoSelecionado');function pagar(){alert('Pagamento simulado com sucesso!');window.location.href='agendar.html'}</script></body></html>
